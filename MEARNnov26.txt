@@ -209,14 +209,27 @@ git -it is a version control system
     -restore old version if something goes working
 
 Repository : it is simply a project folder that git manages
-comit : it is a saved snapshot of your project at a specific point of time
+commit : it is a saved snapshot of your project at a specific point of time
+
+git hub : it is a cloud platform that stores git Repositories online,where git projects are stored,shared and collabrated
+
+BASIC GIT COMMANDS
+-------------------
+
+git --version : check if git is installed
+git status : show the current status of the Repository
+git init : initialize a new Repository
+git add . : stage all changes
+git commit -m "message" : save a snapshot of staged changes
+{
+  git remote add orgin url : link a local Repository to github
+  git push -u origin main :upload code to github and set upstream
+}
+git push : upload new commit
 
 
-=================================================================================
 
-
-
-                      bootstrap
+                      Bootstrap
 ----------------------------------------------------------
 
 boostrap is a free source , css frame used to build responsive and mobile friendly websites
@@ -271,4 +284,4 @@ breakpoints                     class                             width
             -width : w-full, w-<number>
             - height : h-full,h-<number>,h-screen
             -hover : hover:style-classname  ,hover:bg-sky-900
-            responsive classes: sm,md,lg,xl 
+            -responsive classes: sm,md,lg,xl 
